@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "weather_station_components")(type "KiCad")(uri "${KIPRJMOD}/weather_station_components.kicad_sym")(options "")(descr ""))
+)
